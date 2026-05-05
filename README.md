@@ -50,6 +50,7 @@ Run the Agent:
 
 Bash
 python main.py
+
 🎮 Usage
 Text Mode: Type your instructions (e.g., "Build a weather scraper and save it to workspace/").
 
