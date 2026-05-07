@@ -1,5 +1,5 @@
-VibeCode: Autonomous Voice-Guided Software Agent
-VibeCode is an agentic coding assistant that bridges the gap between natural language and execution. Built on LangGraph and Llama 3.3 (70B), it doesn't just suggest code—it writes, verifies, and executes it within a sandboxed workspace. By integrating Speech-to-Text (STT) and Text-to-Speech (TTS), VibeCode allows for a hands-free, "vibe-based" development experience where the agent self-corrects its own bugs.
+VibeShell: Autonomous Voice-Guided Software Agent
+VibeShell is an agentic coding assistant that bridges the gap between natural language and execution. Built on LangGraph and Llama 3.3 (70B), it doesn't just suggest code—it writes, verifies, and executes it within a sandboxed workspace. By integrating Speech-to-Text (STT) and Text-to-Speech (TTS), VibeCode allows for a hands-free, "vibe-based" development experience where the agent self-corrects its own bugs.
 
 🚀 Key Features
 Closed-Loop Execution: The agent follows a strict Write-Read-Execute-Debug cycle. It verifies every file it creates and iterates on the code until the execution output is successful.
